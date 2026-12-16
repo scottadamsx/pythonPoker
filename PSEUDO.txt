@@ -1,0 +1,40 @@
+THIS WILL BE A POKER PYTHON APP
+
+it will be a virtual game
+
+to play game - we must:
+- generate a deck, with shuffle
+- make a game class tht handles rounds and who won the rounds
+- a class that determines the best hands
+- a player class that has a wallet and hand cards, chips in pot
+
+Game:
+    - can switch turns
+    - 
+Player: 
+    - wallet (chips they own)
+    - cardsInHand 
+    - chipsInPot
+
+Round:
+    - has pre bet 
+    - flop
+    - abother round of betting
+    - turn 
+    - another round 
+    - river
+    - another round
+    - determine winner
+
+Dealer:
+    - has a deck
+    - keeps track of who big blind is and small blind
+    - flips cards
+
+Deck:
+    - has 52 cards
+
+card:
+    - has suit
+    - has rank
+
